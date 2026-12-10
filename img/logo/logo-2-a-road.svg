@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 56" width="300" height="56" role="img" aria-label="APEX RIDERS">
+  <!-- літера A як дорога, що звужується до вершини -->
+  <path d="M28 3 L54 53 H42 L28 24 L14 53 H2 Z" fill="#f1efea"/>
+  <path d="M28 30 V53" stroke="#d9480f" stroke-width="3" stroke-dasharray="5 4"/>
+  <text x="68" y="38" font-family="Montserrat, 'Arial Black', Arial, sans-serif" font-weight="800" font-size="24" letter-spacing="2" fill="#f1efea">APEX <tspan fill="#d9480f">RIDERS</tspan></text>
+</svg>
