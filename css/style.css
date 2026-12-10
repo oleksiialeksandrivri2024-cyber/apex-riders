@@ -257,6 +257,13 @@ a {
   color: var(--text-muted);
 }
 
+/* Логотип і кнопка в шапці не переносяться на 2 рядки (ширина 600–700 px) */
+.logo__name,
+.logo__tag,
+.header .btn {
+  white-space: nowrap;
+}
+
 .nav {
   display: flex;
   align-items: center;
