@@ -936,6 +936,20 @@ textarea.form__field {
   .card {
     flex: 1 1 calc(50% - var(--sp-3));
   }
+
+  /* Шапка 901–1200 px: прибираємо підпис логотипа і зменшуємо відступи меню */
+  .header .logo__tag {
+    display: none;
+  }
+
+  .menu {
+    gap: var(--sp-3);
+  }
+
+  .logo__name {
+    font-size: 24px;
+    letter-spacing: 1px;
+  }
 }
 
 @media (max-width: 900px) {
