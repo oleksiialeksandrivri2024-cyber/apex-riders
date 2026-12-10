@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>APEX RIDERS — мотосалон у Львові, тест-драйв і сервіс</title>
+  <meta name="description" content="Мотосалон APEX RIDERS у Львові: нові мотоцикли Honda, Yamaha, Kawasaki, KTM і BMW, безкоштовний тест-драйв, офіційна гарантія та сервісне обслуговування.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="img/logo/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== ШАПКА ========== -->
+  <header class="header">
+    <div class="container header__inner">
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Відкрити меню">
+
+      <a class="logo" href="#top" aria-label="APEX RIDERS — на головну">
+        <svg class="logo__mark" viewBox="0 0 56 56" width="32" height="32" aria-hidden="true">
+          <path d="M28 3 L54 53 H42 L28 24 L14 53 H2 Z" fill="currentColor"/>
+          <path d="M28 30 V53" stroke="#d9480f" stroke-width="3" stroke-dasharray="5 4"/>
+        </svg>
+        <span class="logo__name">APEX <span class="logo__accent">RIDERS</span></span>
+        <span class="logo__tag">мотосалон</span>
+      </a>
+
+      <nav class="nav" aria-label="Головне меню">
+        <ul class="menu">
+          <li><a class="menu__link" href="#catalog">Каталог</a></li>
+          <li><a class="menu__link" href="#compare">Порівняння</a></li>
+          <li><a class="menu__link" href="#service">Сервіс</a></li>
+          <li><a class="menu__link" href="#faq">Питання</a></li>
+        </ul>
+        <div class="nav__contacts">
+          <a href="tel:+380322000000">+38 (032) 200-00-00</a>
+          <p>вул. Городоцька, 120, Львів</p>
+        </div>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--accent btn--sm" href="#test-drive">Тест-драйв</a>
+        <label class="burger" for="nav-toggle" aria-hidden="true"><span></span></label>
+      </div>
+
+      <label class="nav-overlay" for="nav-toggle" aria-hidden="true"></label>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ========== ПЕРШИЙ ЕКРАН (фонове відео) ========== -->
+    <section class="hero">
+      <video class="hero__video" src="video/hero-bg.mp4" poster="img/hero-poster.webp"
+             autoplay muted loop playsinline aria-hidden="true"></video>
+      <div class="container hero__inner">
+        <p class="hero__label">Офіційний дилер · Львів</p>
+        <h1 class="hero__title">Мотоцикли з гарантією та тест-драйвом у&nbsp;Львові</h1>
+        <p class="hero__text">Понад 40 моделей у наявності — від легких 125&nbsp;cc для першого сезону до туристичних ендуро. Оформлення за один день, реєстрація в сервісному центрі МВС — наша турбота.</p>
+        <div class="hero__actions">
+          <a class="btn btn--accent" href="#catalog">Обрати мотоцикл</a>
+          <a class="btn btn--ghost" href="#test-drive">Записатися на тест-драйв</a>
+        </div>
+        <ul class="hero__stats">
+          <li><b>40+</b> моделей у наявності</li>
+          <li><b>3 роки</b> офіційної гарантії</li>
+          <li><b>12 років</b> на ринку Львова</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== ПЕРЕВАГИ ========== -->
+    <section class="benefits section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-head__title">Чому мотоцикл купують у APEX RIDERS</h2>
+          <p class="section-head__text">Продаємо лише техніку, на яку самі даємо сервіс, тому відповідаємо за неї і після покупки.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <img class="card__icon" src="img/icon-key.svg" alt="" width="40" height="40" loading="lazy" decoding="async">
+            <h3 class="card__title">Тест-драйв без передоплати</h3>
+            <p class="card__text">Закритий майданчик 2&nbsp;000&nbsp;м² біля салону, екіпірування видаємо на місці.</p>
+          </article>
+          <article class="card">
+            <img class="card__icon" src="img/icon-shield.svg" alt="" width="40" height="40" loading="lazy" decoding="async">
+            <h3 class="card__title">Офіційна гарантія</h3>
+            <p class="card__text">До 3 років від виробника, перше ТО через 1&nbsp;000&nbsp;км — безкоштовно.</p>
+          </article>
+          <article class="card">
+            <img class="card__icon" src="img/icon-doc.svg" alt="" width="40" height="40" loading="lazy" decoding="async">
+            <h3 class="card__title">Реєстрація за нас</h3>
+            <p class="card__text">Готуємо документи і супроводжуємо в сервісному центрі МВС — номери за 1&nbsp;день.</p>
+          </article>
+          <article class="card">
+            <img class="card__icon" src="img/icon-wrench.svg" alt="" width="40" height="40" loading="lazy" decoding="async">
+            <h3 class="card__title">Власний сервіс</h3>
+            <p class="card__text">6 підйомників, оригінальні запчастини, сезонне зберігання в опалюваному боксі.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== КАТАЛОГ ========== -->
+    <section class="catalog section section--dark" id="catalog">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-head__title">Мотоцикли в наявності</h2>
+          <p class="section-head__text">Ціни з ПДВ. Усі моделі — нові, 2026 модельного року.</p>
+        </div>
+        <div class="cards cards--catalog">
+          <article class="bike-card">
+            <img class="bike-card__img" src="img/bike-honda-cb500f.webp" alt="Мотоцикл Honda CB500F червоного кольору в салоні"
+                 width="400" height="267" loading="lazy" decoding="async">
+            <div class="bike-card__body">
+              <span class="tag">Нейкед · A2</span>
+              <h3 class="bike-card__title">Honda CB500F</h3>
+              <ul class="bike-card__specs">
+                <li>471 cc</li><li>48 к.с.</li><li>189 кг</li>
+              </ul>
+              <p class="bike-card__price">329 000 ₴</p>
+              <a class="btn btn--outline btn--block" href="#test-drive">Записатися на тест-драйв</a>
+            </div>
+          </article>
+          <article class="bike-card">
+            <img class="bike-card__img" src="img/bike-yamaha-mt07.webp" alt="Мотоцикл Yamaha MT-07 чорного кольору в салоні"
+                 width="400" height="267" loading="lazy" decoding="async">
+            <div class="bike-card__body">
+              <span class="tag">Нейкед</span>
+              <h3 class="bike-card__title">Yamaha MT-07</h3>
+              <ul class="bike-card__specs">
+                <li>689 cc</li><li>73 к.с.</li><li>184 кг</li>
+              </ul>
+              <p class="bike-card__price"><s>389 000 ₴</s> 369 000 ₴</p>
+              <a class="btn btn--outline btn--block" href="#test-drive">Записатися на тест-драйв</a>
+            </div>
+          </article>
+          <article class="bike-card">
+            <img class="bike-card__img" src="img/bike-kawasaki-z650.webp" alt="Мотоцикл Kawasaki Z650 сріблястого кольору на виставковому стенді"
+                 width="400" height="267" loading="lazy" decoding="async">
+            <div class="bike-card__body">
+              <span class="tag">Нейкед · A2</span>
+              <h3 class="bike-card__title">Kawasaki Z650</h3>
+              <ul class="bike-card__specs">
+                <li>649 cc</li><li>68 к.с.</li><li>188 кг</li>
+              </ul>
+              <p class="bike-card__price">349 000 ₴</p>
+              <a class="btn btn--outline btn--block" href="#test-drive">Записатися на тест-драйв</a>
+            </div>
+          </article>
+          <article class="bike-card">
+            <img class="bike-card__img" src="img/bike-ktm-390-adventure.webp" alt="Мотоцикл KTM 390 Adventure помаранчевого кольору на виставковому стенді"
+                 width="400" height="267" loading="lazy" decoding="async">
+            <div class="bike-card__body">
+              <span class="tag">Ендуро · A2</span>
+              <h3 class="bike-card__title">KTM 390 Adventure</h3>
+              <ul class="bike-card__specs">
+                <li>399 cc</li><li>45 к.с.</li><li>182 кг</li>
+              </ul>
+              <p class="bike-card__price">319 000 ₴</p>
+              <a class="btn btn--outline btn--block" href="#test-drive">Записатися на тест-драйв</a>
+            </div>
+          </article>
+          <article class="bike-card">
+            <img class="bike-card__img" src="img/bike-bmw-r1300gs.webp" alt="Туристичний ендуро BMW R 1300 GS з кофрами, вигляд збоку"
+                 width="400" height="267" loading="lazy" decoding="async">
+            <div class="bike-card__body">
+              <span class="tag">Туристичний ендуро</span>
+              <h3 class="bike-card__title">BMW R 1300 GS</h3>
+              <ul class="bike-card__specs">
+                <li>1300 cc</li><li>145 к.с.</li><li>237 кг</li>
+              </ul>
+              <p class="bike-card__price">1 120 000 ₴</p>
+              <a class="btn btn--outline btn--block" href="#test-drive">Записатися на тест-драйв</a>
+            </div>
+          </article>
+          <article class="bike-card">
+            <img class="bike-card__img" src="img/bike-honda-cb125r.webp" alt="Легкий мотоцикл Honda CB125R чорного кольору"
+                 width="400" height="267" loading="lazy" decoding="async">
+            <div class="bike-card__body">
+              <span class="tag">Для новачків · A1</span>
+              <h3 class="bike-card__title">Honda CB125R</h3>
+              <ul class="bike-card__specs">
+                <li>125 cc</li><li>15 к.с.</li><li>130 кг</li>
+              </ul>
+              <p class="bike-card__price">209 000 ₴</p>
+              <a class="btn btn--outline btn--block" href="#test-drive">Записатися на тест-драйв</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ПОРІВНЯННЯ (таблиця) ========== -->
+    <section class="compare section" id="compare">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-head__title">Порівняння моделей</h2>
+          <p class="section-head__text">Ключові характеристики мотоциклів, які найчастіше обирають на перший і другий сезон.</p>
+        </div>
+        <div class="table-wrap">
+          <table class="spec-table">
+            <caption>Дані виробників для моделей 2026 року. Ціни дійсні до 31 грудня 2026.</caption>
+            <thead>
+              <tr>
+                <th scope="col">Модель</th>
+                <th scope="col">Двигун</th>
+                <th scope="col">Потужність</th>
+                <th scope="col">Вага</th>
+                <th scope="col">Висота сидіння</th>
+                <th scope="col">Категорія</th>
+                <th scope="col">Ціна</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Honda CB125R</th><td>125 cc</td><td>15 к.с.</td><td>130 кг</td><td>816 мм</td><td>A1</td><td>209 000 ₴</td></tr>
+              <tr><th scope="row">KTM 390 Adventure</th><td>399 cc</td><td>45 к.с.</td><td>182 кг</td><td>830 мм</td><td>A2</td><td>319 000 ₴</td></tr>
+              <tr><th scope="row">Honda CB500F</th><td>471 cc</td><td>48 к.с.</td><td>189 кг</td><td>785 мм</td><td>A2</td><td>329 000 ₴</td></tr>
+              <tr><th scope="row">Kawasaki Z650</th><td>649 cc</td><td>68 к.с.</td><td>188 кг</td><td>790 мм</td><td>A2</td><td>349 000 ₴</td></tr>
+              <tr><th scope="row">Yamaha MT-07</th><td>689 cc</td><td>73 к.с.</td><td>184 кг</td><td>805 мм</td><td>A</td><td>369 000 ₴</td></tr>
+              <tr><th scope="row">BMW R 1300 GS</th><td>1300 cc</td><td>145 к.с.</td><td>237 кг</td><td>850 мм</td><td>A</td><td>1 120 000 ₴</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== СЕРВІС (блок з цінами) ========== -->
+    <section class="service section section--dark" id="service">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-head__title">Сервісні пакети</h2>
+          <p class="section-head__text">Фіксована ціна за роботу. Запчастини та мастила — за прайсом виробника.</p>
+        </div>
+        <div class="pricing">
+          <article class="plan">
+            <h3 class="plan__name">Базове ТО</h3>
+            <p class="plan__desc">Для мотоциклів до 10&nbsp;000&nbsp;км пробігу</p>
+            <p class="plan__price">1 800 <span>₴</span></p>
+            <ul class="plan__list">
+              <li>Заміна мастила та фільтра</li>
+              <li>Перевірка гальм і ланцюга</li>
+              <li>Діагностика електроніки</li>
+            </ul>
+            <a class="btn btn--outline btn--block plan__btn" href="#test-drive">Записатися</a>
+          </article>
+          <article class="plan plan--featured">
+            <span class="plan__badge">Найчастіше обирають</span>
+            <h3 class="plan__name">Підготовка до сезону</h3>
+            <p class="plan__desc">Після зимового зберігання</p>
+            <p class="plan__price">3 900 <span>₴</span></p>
+            <ul class="plan__list">
+              <li>Усе з базового ТО</li>
+              <li>Заміна гальмівної рідини</li>
+              <li>Чистка і змащення ланцюга</li>
+              <li>Перевірка й зарядка АКБ</li>
+            </ul>
+            <a class="btn btn--accent btn--block plan__btn" href="#test-drive">Записатися</a>
+          </article>
+          <article class="plan">
+            <h3 class="plan__name">Зимове зберігання</h3>
+            <p class="plan__desc">З листопада по березень</p>
+            <p class="plan__price">6 500 <span>₴</span></p>
+            <ul class="plan__list">
+              <li>Опалюваний бокс із охороною</li>
+              <li>Підзарядка АКБ щомісяця</li>
+              <li>Мийка перед видачею</li>
+              <li>Евакуатор у межах Львова</li>
+            </ul>
+            <a class="btn btn--outline btn--block plan__btn" href="#test-drive">Записатися</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TRADE-IN (фонове зображення) ========== -->
+    <section class="trade-in">
+      <div class="container trade-in__inner">
+        <h2 class="trade-in__title">Обміняйте свій мотоцикл на новий</h2>
+        <p class="trade-in__text">Оцінимо ваш мотоцикл за 30 хвилин і зарахуємо його вартість у ціну нового. Без оголошень і торгу з покупцями.</p>
+        <a class="btn btn--accent" href="#test-drive">Записатися на оцінку</a>
+      </div>
+    </section>
+
+    <!-- ========== ТЕСТ-ДРАЙВ (форма) ========== -->
+    <section class="test-drive section" id="test-drive">
+      <div class="container test-drive__body">
+        <div class="test-drive__info">
+          <h2 class="section-head__title">Запис на тест-драйв</h2>
+          <p class="section-head__text">Залиште заявку — менеджер передзвонить протягом 30 хвилин у робочий час і підтвердить дату.</p>
+          <ul class="test-drive__list">
+            <li>Потрібне посвідчення водія категорії A, A1 або A2</li>
+            <li>Шолом, рукавиці та куртку видаємо в салоні</li>
+            <li>Тривалість заїзду — до 30 хвилин</li>
+          </ul>
+        </div>
+
+        <form class="form" action="https://api.web3forms.com/submit" method="post">
+          <input type="hidden" name="access_key" value="96159a0a-02eb-4d00-a34e-5408b6f7a55c">
+          <input type="hidden" name="subject" value="Заявка на тест-драйв з сайту APEX RIDERS">
+          <input type="checkbox" name="botcheck" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <fieldset class="form__group">
+            <legend class="form__legend">Ваші контакти</legend>
+            <label class="form__label" for="td-name">Ім'я</label>
+            <input class="form__field" type="text" id="td-name" name="name"
+                   placeholder="Андрій" minlength="2" maxlength="40" autocomplete="name" required>
+
+            <label class="form__label" for="td-phone">Телефон</label>
+            <input class="form__field" type="tel" id="td-phone" name="phone"
+                   placeholder="+380671234567" pattern="(\+38)?0[0-9]{9}"
+                   title="Номер у форматі +380671234567 або 0671234567" autocomplete="tel" required>
+
+            <label class="form__label" for="td-email">Email</label>
+            <input class="form__field" type="email" id="td-email" name="email"
+                   placeholder="andrii@gmail.com" autocomplete="email">
+          </fieldset>
+
+          <fieldset class="form__group">
+            <legend class="form__legend">Деталі заїзду</legend>
+            <label class="form__label" for="td-model">Модель</label>
+            <select class="form__field" id="td-model" name="model" required>
+              <option value="">Оберіть модель</option>
+              <option>Honda CB125R</option>
+              <option>KTM 390 Adventure</option>
+              <option>Honda CB500F</option>
+              <option>Kawasaki Z650</option>
+              <option>Yamaha MT-07</option>
+              <option>BMW R 1300 GS</option>
+            </select>
+
+            <label class="form__label" for="td-date">Бажана дата</label>
+            <input class="form__field" type="date" id="td-date" name="date"
+                   min="2026-12-01" required>
+
+            <fieldset class="form__group form__group--radio">
+              <legend class="form__label">Ваш досвід</legend>
+              <div class="form__radio">
+                <input type="radio" id="td-exp-0" name="experience" value="Новачок" checked>
+                <label for="td-exp-0">Перший мотоцикл</label>
+              </div>
+              <div class="form__radio">
+                <input type="radio" id="td-exp-1" name="experience" value="1–3 сезони">
+                <label for="td-exp-1">1–3 сезони</label>
+              </div>
+              <div class="form__radio">
+                <input type="radio" id="td-exp-2" name="experience" value="Понад 3 сезони">
+                <label for="td-exp-2">Понад 3 сезони</label>
+              </div>
+            </fieldset>
+
+            <label class="form__label" for="td-comment">Коментар</label>
+            <textarea class="form__field" id="td-comment" name="comment" rows="3"
+                      maxlength="500" placeholder="Наприклад: цікавить trade-in мого Suzuki SV650"></textarea>
+          </fieldset>
+
+          <div class="form__checkbox">
+            <input type="checkbox" id="td-agree" name="agree" required>
+            <label for="td-agree">Погоджуюсь на обробку персональних даних</label>
+          </div>
+
+          <button class="btn btn--accent btn--block" type="submit">Записатися на тест-драйв</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ========== ПИТАННЯ ========== -->
+    <section class="faq section section--dark" id="faq">
+      <div class="container faq__inner">
+        <h2 class="section-head__title">Часті питання</h2>
+        <details class="faq__item">
+          <summary class="faq__question">Чи можна купити мотоцикл без посвідчення категорії A?</summary>
+          <p class="faq__answer">Так, купити й зареєструвати мотоцикл можна. Але для тест-драйву і їзди дорогами потрібна відповідна категорія — A1 до 125 cc, A2 до 35 кВт, A без обмежень.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">Чи є розстрочка?</summary>
+          <p class="faq__answer">Так, від 3 до 24 місяців через партнерські банки. Рішення — за 15 хвилин у салоні за паспортом і кодом.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">Скільки коштує перше ТО?</summary>
+          <p class="faq__answer">Перше ТО після обкатки (1&nbsp;000&nbsp;км) — безкоштовне для мотоциклів, куплених у APEX RIDERS. Оплачуються лише мастило та фільтр.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">Ви приймаєте мотоцикли в trade-in?</summary>
+          <p class="faq__answer">Так, приймаємо мотоцикли будь-яких марок не старші за 2012 рік. Оцінка безкоштовна і займає до 30 хвилин.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== ПІДВАЛ ========== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <a class="logo" href="#top" aria-label="APEX RIDERS — на головну">
+          <svg class="logo__mark" viewBox="0 0 56 56" width="32" height="32" aria-hidden="true">
+            <path d="M28 3 L54 53 H42 L28 24 L14 53 H2 Z" fill="currentColor"/>
+            <path d="M28 30 V53" stroke="#d9480f" stroke-width="3" stroke-dasharray="5 4"/>
+          </svg>
+          <span class="logo__name">APEX <span class="logo__accent">RIDERS</span></span>
+        </a>
+        <p class="footer__text">Продаж, сервіс і зберігання мотоциклів у Львові з 2014 року.</p>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__title">Розділи</h3>
+        <ul class="footer__list">
+          <li><a href="#catalog">Каталог</a></li>
+          <li><a href="#compare">Порівняння</a></li>
+          <li><a href="#service">Сервіс</a></li>
+          <li><a href="#test-drive">Тест-драйв</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__title">Контакти</h3>
+        <ul class="footer__list">
+          <li><a href="tel:+380322000000">+38 (032) 200-00-00</a></li>
+          <li><a href="mailto:hello@apexriders.lviv.ua">hello@apexriders.lviv.ua</a></li>
+          <li>вул. Городоцька, 120, Львів</li>
+          <li>Пн–Сб 9:00–19:00</li>
+        </ul>
+      </div>
+    </div>
+    <p class="container footer__copy">© 2026 APEX RIDERS. Навчальний проєкт, ціни та контакти вигадані. Фото: Wikimedia Commons (CC BY / CC BY-SA), відео: Pexels.</p>
+  </footer>
+
+</body>
+</html>

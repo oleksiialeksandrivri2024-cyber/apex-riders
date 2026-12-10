@@ -1,0 +1,11 @@
+# Системні файли
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Редактори
+.vscode/
+.idea/
+
+# Вихідні медіа до стиснення
+source/
