@@ -2,7 +2,7 @@
 
 Навчальний односторінковий сайт мотосалону у Львові, зверстаний на чистих HTML і CSS (без фреймворків і JavaScript) в межах курсу «Прикладне та Web-програмування».
 
-**Живий сайт:** https://USERNAME.github.io/apex-riders/
+**Живий сайт:** https://oleksiialeksandrivri2024-cyber.github.io/apex-riders/
 
 ## Що є на сторінці
 - шапка з бургер-меню на CSS (`:checked`), доступним з клавіатури;
